@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Property Post Maker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="panel form-panel">
+      <div class="brand-mini">
+        <div class="logo">MG</div>
+        <div>
+          <strong>Mani Group Realty</strong>
+          <span>Property Post Maker</span>
+        </div>
+      </div>
+
+      <h1>Create a property post in seconds</h1>
+      <p class="subtext">Fill the four fields below. Branding and contact details are added automatically.</p>
+
+      <form id="propertyForm">
+        <label>
+          Property & Type
+          <input id="propertyType" type="text" value="4 BHK Luxury Villa" placeholder="e.g. 4 BHK Luxury Villa" required />
+        </label>
+
+        <label>
+          Location
+          <input id="location" type="text" value="Sushant Golf City, Lucknow" placeholder="e.g. Sushant Golf City, Lucknow" required />
+        </label>
+
+        <label>
+          Price
+          <input id="price" type="text" value="₹2.5 Cr onwards" placeholder="e.g. ₹2.5 Cr onwards" required />
+        </label>
+
+        <label>
+          Highlights
+          <textarea id="highlights" rows="3" placeholder="e.g. 3000 sq.ft · Corner plot · Ready to move" required>3000 sq.ft · Corner plot · Ready to move</textarea>
+        </label>
+
+        <button type="submit">Generate Post</button>
+        <div id="statusMessage" class="status-message" aria-live="polite"></div>
+        <button type="button" class="secondary" id="downloadBtn">Download Sample Post</button>
+      </form>
+
+      <p class="made-by">Built by <strong>Sai Lakshmi</strong></p>
+    </section>
+
+    <section class="panel preview-panel">
+      <div class="preview-heading">
+        <div>
+          <span class="eyebrow">LIVE PREVIEW</span>
+          <h2>Your ready-to-share post</h2>
+        </div>
+      </div>
+
+      <div class="post-card" id="postCard">
+        <div class="post-topbar">
+          <div class="post-logo">MG</div>
+          <div>
+            <div class="post-brand">MANI GROUP REALTY</div>
+            <div class="post-tagline">Homes worth coming home to</div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="house-icon">⌂</div>
+          <div class="hero-badge">PREMIUM LISTING</div>
+        </div>
+
+        <div class="post-content">
+          <div class="post-title" id="previewProperty">4 BHK Luxury Villa</div>
+          <div class="post-location" id="previewLocation">Sushant Golf City, Lucknow</div>
+
+          <div class="price-box">
+            <span>Starting from</span>
+            <strong id="previewPrice">₹2.5 Cr onwards</strong>
+          </div>
+
+          <div class="highlight-row" id="previewHighlights"></div>
+        </div>
+
+        <div class="contact-strip">
+          <div>
+            <span>CALL / WHATSAPP</span>
+            <strong>+91 86882 83737</strong>
+          </div>
+          <div class="contact-right">
+            <span>Presented by</span>
+            <strong>Sai Lakshmi</strong>
+          </div>
+        </div>
+      </div>
+
+      <p class="hint">Tip: update the phone number and name in <code>script.js</code> before submitting.</p>
+    </section>
+  </main>
+
+  <canvas id="downloadCanvas" width="1080" height="1080" hidden></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
